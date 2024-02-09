@@ -1,17 +1,19 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import home from './pages/home';
-import about from './pages/signup';
-import contact from './pages/signin';
-import services from './pages/profile';
+import Home from './pages/home';
+import SignUp from './pages/signup';
+import SignIn from './pages/signin';
+import Profile from './pages/profile';
+import Header from './components/header';
 
 export default function App() {
   return (
     <BrowserRouter>
+    <Header/>
       <Routes>
-        <Route path="/" element={<home/>} />
-        <Route path="/" element={<signin/>} />
-        <Route path="/" element={<signup/>} />
-        <Route path="/" element={<profile/>} />
+        <Route path="/" element={<Home/>} />
+        <Route path="/signin" element={<SignIn/>} />
+        <Route path="/signup" element={<SignUp/>} />
+        <Route path="/profile" element={<Profile/>} />
       </Routes>
     </BrowserRouter>
   );
